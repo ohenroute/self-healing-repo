@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Validation Loop"
+  short_description: "Pre-commit lint/test validation loop"
+  default_prompt: "Use $change-validation-loop to run make lint and make test before commit, apply only minor fixes automatically, rerun checks after changes, and abort on any error."
